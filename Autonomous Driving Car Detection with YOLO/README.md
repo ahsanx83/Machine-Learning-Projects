@@ -1,8 +1,8 @@
 # Autonomous Driving Car Detection with YOLO
 
-<img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/yolo_car_detection.PNG" width="800">
+<img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/yolo_car_detection.PNG" width="800">
 
-The goal of this project is to implement car object detection using the YOLO (You Only Look Once) model. [Notebook](https://nbviewer.org/github/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/Autonomous_Driving_Car_Detection_with_YOLO.ipynb)<br/>
+The goal of this project is to implement car object detection using the YOLO (You Only Look Once) model. [Notebook](https://nbviewer.org/github/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/Autonomous_Driving_Car_Detection_with_YOLO.ipynb)<br/>
 Object detection ideas were gathered from YOLO papers: [Redmon et al., 2016](https://arxiv.org/abs/1506.02640) and [Redmon and Farhadi, 2016.](https://arxiv.org/abs/1612.08242)
 
 ## YOLO Model
@@ -15,7 +15,7 @@ Object detection ideas were gathered from YOLO papers: [Redmon et al., 2016](htt
 
 **YOLO_v2** detects 80 class objects and so the bounding box item c is 80 dimensional vector where one component is 1.
 
-<img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/box_label.png" width="500"/>
+<img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/box_label.png" width="500"/>
 
 ### Anchor Boxes
 - Anchor boxes are chosen by exploring the training data to choose reasonable height/width ratios that represent the different classes.
@@ -26,13 +26,13 @@ Object detection ideas were gathered from YOLO papers: [Redmon et al., 2016](htt
 - Grid cell on which the center of an object falls, is resposible for detecting the object.
 - Each of 19x19 grid cell encodes information of 5 Anchor boxes
 
-<img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/architecture.png" width="500"/>
+<img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/architecture.png" width="500"/>
 
 ### Bounding Box Class Scores
 - Each bounding box class scores are calculated by element-wise product, scorec,i=pc×ci
 - Class score with highest proabability is the detected object class type for the Bounding Box
 
-<img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/probability_extraction.png" width="500"/>
+<img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/probability_extraction.png" width="500"/>
 
 ### Visualizing Bounding Box
 - Calculate maximum class scores for 5 anchor boxes in each of 19x19 grid cells which represent the object class type
@@ -40,8 +40,8 @@ Object detection ideas were gathered from YOLO papers: [Redmon et al., 2016](htt
 - Another way to visualize is drawing bounding boxe rectangles in the image
 
 <p float="left">
-  <img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/proba_map.png" width="450"/>
-  <img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/anchor_map.png" width="300"/>
+  <img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/proba_map.png" width="450"/>
+  <img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/anchor_map.png" width="300"/>
 </p>
 
 ## YOLO Bounding Box Filtering
@@ -57,7 +57,7 @@ Non-max Suppression is a bounding box filtering technique to drop unnecessary ov
 - Repeat steps until all lower score boxes are removed
 
 
-<img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/non-max-suppression.png" width="500"/>
+<img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/nb_images/non-max-suppression.png" width="500"/>
 
 
 ### YOLO Bounding Box Evaluation
@@ -84,16 +84,16 @@ YOLO pre-trained model **YOLO_v2** based on paper [YOLO9000: Better, Faster, Str
 - Load image from file and detect car in the image with `yolo_model_prediction`
 
 <p float="left">
-  <img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/images/road_image.jpg" width="300"/>
+  <img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/images/road_image.jpg" width="300"/>
   
-  <img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/images/road_image_car_detection.png" width="300"/>
+  <img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/images/road_image_car_detection.png" width="300"/>
 </p>
 
 ### Video Car Detection
 
 - Extract frames from video file with **OpenCV** and predict car object with `yolo_video_car_detection`
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/video/yolo_video.gif)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/Autonomous%20Driving%20Car%20Detection%20with%20YOLO/video/yolo_video.gif)
 
 
 
