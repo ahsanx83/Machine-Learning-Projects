@@ -1,8 +1,8 @@
 # COVID-19 Death Prediction
 
-<img src="https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/covid_death_prediction.avif" width="800">
+<img src="https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/covid_death_prediction.avif" width="800">
 
-A Deep Learning Model is developed in this project to predict death risk of COVID-19 patients. [Notebook](https://nbviewer.org/github/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/notebook/COVID_19_Death_Prediction.ipynb)
+A Deep Learning Model is developed in this project to predict death risk of COVID-19 patients. [Notebook](https://nbviewer.org/github/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/notebook/COVID_19_Death_Prediction.ipynb)
 
 ## [Dataset](https://github.com/ahsan-83/Machine-Learning-Projects/tree/main/COVID-19%20Death%20Prediction/datasets)
 
@@ -39,27 +39,27 @@ A Deep Learning Model is developed in this project to predict death risk of COVI
 
 **Death Distribution**
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/death_distribution.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/death_distribution.png)
 
 - Death and alive case do not have even distribution.
 
 **Feature-Death Bar Plot**
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/feature_death_barplot.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/feature_death_barplot.png)
 
 - More male died compared to female but overall, SEX feature had very little impact on covid deaths.
 - INTUBED, ICU and PREGNANT feature has too many missing values.
 
 **Age-Death Distribution**
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/age_death_distribution.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/age_death_distribution.png)
 
 - Patients are roughly between 20-60 years old.
 - The older patients are more likely to die compared to younger ones.
 
 **Feature Correlations**
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/correlation_mat.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/correlation_mat.png)
 
 - COPD, ASTHMA, INMSUPR, OTHER_DISEASE, CARDIOVASCULAR, OBESITY, RENAL_CHRONIC, TOBACCO features has lower correlations.
 
@@ -80,7 +80,7 @@ LR Model | 0.938971 | 0.638825 | 0.369167 | 0.467926
 
 **Model Confusion Matrix**
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/LR_model_confusion_mat.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/LR_model_confusion_mat.png)
 
 **Model Analysis**
 
@@ -92,7 +92,7 @@ LR Model | 0.938971 | 0.638825 | 0.369167 | 0.467926
 - Dataset is unbalanced in terms of dead and alive patients.
 - Dataset is undersampled by keeping all dead patient records while shrinking alive patient records.
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/death_distribution_undersample.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/death_distribution_undersample.png)
 
 **Model Evaluation Metrics for Undersampled Data**
 
@@ -102,11 +102,11 @@ LR Model Under Sampled | 0.910423 | 0.882462 | 0.947661 | 0.913900
 
 **Model Confusion Matrix for Undersampled Data**
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/LR_undersample_model_confusion_mat.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/LR_undersample_model_confusion_mat.png)
 
 ## Model Comparison
 
-![](https://github.com/ahsan-83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/model_comparison.png)
+![](https://github.com/ahsanx83/Machine-Learning-Projects/blob/main/COVID-19%20Death%20Prediction/resources/model_comparison.png)
 
 - F1 Score increased from 47 to 91 after Under Sampling Data.
 - Also Pression and Recall is higher in Under Sampled Model.
