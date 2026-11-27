@@ -1,8 +1,8 @@
 # L-layer Deep Neural Network : Cat Image Classification
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/deep_neural_network.jpg" width="800"/>
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/deep_neural_network.jpg" width="800"/>
 
-L-layer Deep Neural Network Model is developed from scratch with python for Cat vs non-cat image binary classification. [Notebook](https://nbviewer.org/github/ahsan-83/Machine-Learning-Projects/blob/main/L-layer%20Deep%20Neural%20Network/notebook/L-layer%20Deep%20Neural%20Network.ipynb)
+L-layer Deep Neural Network Model is developed from scratch with python for Cat vs non-cat image binary classification. [Notebook](https://nbviewer.org/github/ahsanx83/Machine-Learning-Projects/blob/main/L-layer%20Deep%20Neural%20Network/notebook/L-layer%20Deep%20Neural%20Network.ipynb)
 
 ## L-layer Deep Neural Network Model Architecture
 
@@ -12,7 +12,7 @@ L-layer Deep Neural Network Model is developed from scratch with python for Cat 
 - Compute gradients of loss function respect to parameters of hidden layers in Linear Backward Activation
 - Update hidden layer parameters for gradient descent using learning rate
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/model_architecture.png" width="800">
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/model_architecture.png" width="800">
 
 ## L-layer Deep Neural Network Model Implementation
 
@@ -32,7 +32,7 @@ Parameter initialization (Weights and Biases) for L-layer neural network impleme
 - L-layer Model Forward Propagation involves *LINEAR->RELU* activation in  $L-1$ layers and *LINEAR->SIGMOID* activation in last layer as implemented in `L_model_forward`
 - Forward Propagation prediction output $\hat{Y}$ is denoted as **`AL`** $A^{[L]} = \sigma(Z^{[L]}) = \sigma(W^{[L]} A^{[L-1]} + b^{[L]})$
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/forward_propagation.png" width="800">
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/forward_propagation.png" width="800">
 
 **Cost Function**
 
@@ -44,11 +44,11 @@ $$ J = -\frac{1}{m} \sum\limits_{i = 1}^{m} (y^{(i)}\log\left(a^{[L] (i)}\right)
 
 - Backward Propagation computes gradients of the loss function with respect to the parameters. 
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/backward_propagation.png" width="700">
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/backward_propagation.png" width="700">
 
 - Linear Backward computes  $dW^{[l]}, db^{[l]}, dA^{[l-1]}$ from Linear Forward equation $Z^{[l]} = W^{[l]} A^{[l-1]} + b^{[l]}$ <br/> assuming $dZ^{[l]} = \frac{\partial \mathcal{L} }{\partial Z^{[l]}}$ is already computed for layer $l$
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/linear_backward_propagation.png" width="400">
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/linear_backward_propagation.png" width="400">
 
 $$ dW^{[l]} = \frac{\partial \mathcal{J} }{\partial W^{[l]}} = \frac{1}{m} dZ^{[l]} A^{[l-1] T}$$
 
@@ -64,7 +64,7 @@ $$ dA^{[l-1]} = \frac{\partial \mathcal{L} }{\partial A^{[l-1]}} = W^{[l] T} dZ^
 
 - `L_model_backward` computes gradients of loss function respect to parameters in each hidden layer of deep neural network backward. 
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/backward_propagation_layers.png" width="500">
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/backward_propagation_layers.png" width="500">
 
 At first, derivative of loss function respect to prediction **`dAL`** is computed with equation 
 
@@ -119,13 +119,13 @@ $$ F1 Score = \frac{2 \times Precision \times Recall}{(Precision + Recall)}$$
 
 ## Cat Image Dataset
 
-["Cat vs non-Cat" dataset](https://github.com/ahsan-83/Machine-Learning-Projects/tree/main/L-layer%20Deep%20Neural%20Network/datasets) stored as `train_catvnoncat.h5` and `test_catvnoncat.h5` contains 64 x 64 dimension labelled images.
+["Cat vs non-Cat" dataset](https://github.com/ahsanx83/Machine-Learning-Projects/tree/main/L-layer%20Deep%20Neural%20Network/datasets) stored as `train_catvnoncat.h5` and `test_catvnoncat.h5` contains 64 x 64 dimension labelled images.
 
 Image shape : (64, 64, 3)
 
 - Reshape train and test image dataset before training model
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/cat_image_reshape.png"/>
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/cat_image_reshape.png"/>
 
 - Normalize image data to have feature values in range [0,1]
 
@@ -144,7 +144,7 @@ Model contains 3 hidden layers with [20, 7, 5] units, input layer with 12288 uni
 
 Model training accuracy 99.5 %
 
-<img src="https://raw.githubusercontent.com/ahsan-83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/model_loss.png"/>
+<img src="https://raw.githubusercontent.com/ahsanx83/Machine-Learning-Projects/main/L-layer%20Deep%20Neural%20Network/images/model_loss.png"/>
 
 
 ## Model Evaluation
